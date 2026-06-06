@@ -1,0 +1,30 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "password": "password123",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "a3ac2e35-bc99-4589-a01a-f3d03c86d487",
+    "name": "New User",
+    "email": "newuser@example.com",
+    "password": "password123",
+    "createdAt": "2026-05-12T06:05:30.733Z"
+  },
+  {
+    "id": "629df546-061c-433c-b532-5a7c3a041a95",
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "password123",
+    "createdAt": "2026-05-12T06:24:25.414Z"
+  },
+  {
+    "id": "1122769c-6f5e-4815-9b0a-764aae3aca4c",
+    "name": "E2E Test User",
+    "email": "e2e_test_3001@example.com",
+    "password": "password123",
+    "createdAt": "2026-05-20T06:43:05.421Z"
+  }
+]

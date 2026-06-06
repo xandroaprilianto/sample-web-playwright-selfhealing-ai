@@ -1,0 +1,1092 @@
+[
+  {
+    "id": "22003d72-ac52-422c-943d-0a0bd682e1bb",
+    "userId": "",
+    "name": "Admin",
+    "email": "admin@example.com",
+    "subject": "Technical Issue",
+    "priority": "high",
+    "message": "This is a test message for support verification. It needs to be at least 20 characters long.",
+    "createdAt": "2026-05-12T06:09:35.406Z"
+  },
+  {
+    "id": "9edf6eeb-6289-4604-ab54-5c715d5aafbf",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "General Inquiry",
+    "priority": "medium",
+    "message": "Checking if the pre-filling and redirection are now working correctly after the fix.",
+    "createdAt": "2026-05-12T06:18:55.515Z"
+  },
+  {
+    "id": "0e3159a5-6afc-4f3c-b5c9-dc0257e844df",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Technical Issue",
+    "priority": "medium",
+    "message": "This is a very long test message that is definitely more than twenty characters long to satisfy the validation requirement.",
+    "createdAt": "2026-05-12T06:47:16.787Z"
+  },
+  {
+    "id": "7e3635e5-a321-4a49-a800-153530d2c277",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Technical Issue",
+    "priority": "low",
+    "message": "Ini adalah pesan bantuan teknis untuk testing aplikasi.",
+    "createdAt": "2026-05-20T07:03:59.729Z"
+  },
+  {
+    "id": "798a3525-2e93-4cf6-a885-18bef6dcb25a",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Technical Issue",
+    "priority": "low",
+    "message": "Ini adalah pesan bantuan teknis untuk testing aplikasi di V2.",
+    "createdAt": "2026-05-20T07:04:24.661Z"
+  },
+  {
+    "id": "95b8c99f-77bd-4e63-94a2-f2d57aa90239",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Crudelis patrocinor curiositas utor. Triduana cenaculum vitium carmen talis tam autem.",
+    "createdAt": "2026-05-20T07:09:33.986Z"
+  },
+  {
+    "id": "0465fe98-7e31-45b9-9b65-0080cdc0d4f5",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Crudelis patrocinor curiositas utor. Triduana cenaculum vitium carmen talis tam autem.",
+    "createdAt": "2026-05-20T07:09:34.618Z"
+  },
+  {
+    "id": "1a40e687-3bfa-4b9e-b988-e42a56168ae6",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Officia verumtamen theatrum utor. Quia curvo censura.",
+    "createdAt": "2026-05-20T07:09:36.101Z"
+  },
+  {
+    "id": "da86649c-8448-40e6-9c84-2fd2268b8a5a",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Vulgo deludo aiunt arcesso acceptus conitor verto nesciunt cetera. Truculenter qui acerbitas.",
+    "createdAt": "2026-05-20T07:10:13.726Z"
+  },
+  {
+    "id": "0e671caf-83c3-4361-aa54-cfae22e31efd",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "General Inquiry",
+    "priority": "low",
+    "message": "Brevis expedita ver harum sufficio uterque tumultus. Desparatus strenuus altus tunc.",
+    "createdAt": "2026-05-20T07:10:13.804Z"
+  },
+  {
+    "id": "ed342022-ba7b-4400-a5d8-8fd5dcb27be7",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Vulgo deludo aiunt arcesso acceptus conitor verto nesciunt cetera. Truculenter qui acerbitas.",
+    "createdAt": "2026-05-20T07:10:14.375Z"
+  },
+  {
+    "id": "72179402-617f-45aa-ab0e-1f0389641e93",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Universe numquam vetus curatio. Eveniet appositus vae aiunt sollicito pecto.",
+    "createdAt": "2026-05-20T07:12:22.095Z"
+  },
+  {
+    "id": "5a2f5535-8055-4125-8803-abab0adcb465",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Impedit caste torqueo vestigium canonicus cilicium uxor corrumpo dedecor necessitatibus. Explicabo vero credo adopto cotidie confido cedo.",
+    "createdAt": "2026-05-20T07:12:22.218Z"
+  },
+  {
+    "id": "f3c372cf-3b8a-4939-95e4-56fae34053e9",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Universe numquam vetus curatio. Eveniet appositus vae aiunt sollicito pecto.",
+    "createdAt": "2026-05-20T07:12:22.734Z"
+  },
+  {
+    "id": "622cf221-14a2-4dc3-b0fe-3c5d205ee92f",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:24:32.902Z"
+  },
+  {
+    "id": "020eee19-64c5-4541-9cde-966cc2419abc",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:24:33.244Z"
+  },
+  {
+    "id": "f0bf5b39-08d4-445e-8c8c-5cb1baca8211",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:24:33.518Z"
+  },
+  {
+    "id": "21d04156-5c86-4772-ae08-8f9524eada63",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:29:34.845Z"
+  },
+  {
+    "id": "cb6ddcae-0d2c-4bcf-b36b-e507467022a5",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:29:35.220Z"
+  },
+  {
+    "id": "95ad7030-2e46-42ed-9bfe-961fca98ed31",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:29:35.466Z"
+  },
+  {
+    "id": "ceab80cf-df0d-4c10-8f24-a4d4a65e2622",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:30:58.131Z"
+  },
+  {
+    "id": "562ec6fc-ce70-444f-8e95-8847c6e8679a",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:30:58.534Z"
+  },
+  {
+    "id": "cb3d2b61-86fb-4d1d-8405-30437815af06",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:30:58.810Z"
+  },
+  {
+    "id": "fbbdeb06-b38f-4c98-9282-a28385f37fda",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:38:17.448Z"
+  },
+  {
+    "id": "60382a0a-da36-4a33-9eb6-9bbf7b312eb2",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:38:18.546Z"
+  },
+  {
+    "id": "579954e2-0f1f-4552-8107-b1b31ce604e5",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:38:46.930Z"
+  },
+  {
+    "id": "e00eb83a-9043-4b79-b149-7d543e8a23da",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T07:38:47.778Z"
+  },
+  {
+    "id": "1904253b-928c-4476-961a-c9b860fd6536",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T08:48:42.401Z"
+  },
+  {
+    "id": "cdc00b29-3fcf-4fea-802b-4409f596759e",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T08:48:43.172Z"
+  },
+  {
+    "id": "6535d229-f815-4d88-a696-dc6cfcea4b51",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T08:48:43.701Z"
+  },
+  {
+    "id": "f0ca5a3f-8dc3-4ba0-9f2e-91c68af14613",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T08:53:11.407Z"
+  },
+  {
+    "id": "f664bc4c-efd9-400d-a3fe-3b10318db38c",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T08:53:31.884Z"
+  },
+  {
+    "id": "ce8e09e3-a69f-418e-adcf-f82236602ce4",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T08:53:32.206Z"
+  },
+  {
+    "id": "5c7a2539-098b-4552-a928-ae0bc147d17f",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T08:53:46.421Z"
+  },
+  {
+    "id": "b7c52e36-3978-4df2-8140-af5c15ad813d",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T08:53:47.203Z"
+  },
+  {
+    "id": "b8456c59-f245-465e-a24e-b3798f0f3fa2",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T08:53:47.469Z"
+  },
+  {
+    "id": "55d20f47-e2b5-475b-8ac1-e29103623224",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T09:29:31.616Z"
+  },
+  {
+    "id": "45e80c1b-ad31-46ad-8bc2-e7334337e980",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-20T09:29:31.874Z"
+  },
+  {
+    "id": "0d5dbe45-b9cf-4fa6-ad44-914995ad4ed5",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-21T11:37:37.783Z"
+  },
+  {
+    "id": "fc41fff2-6f29-4f8a-af47-00ffa0a087ae",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-21T11:37:38.824Z"
+  },
+  {
+    "id": "6f4cd2f1-197f-47dc-b42f-e66d69caafbf",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-21T12:09:23.082Z"
+  },
+  {
+    "id": "c91b0f1d-3e4b-4f20-b8fe-93ad027bd08a",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-21T12:09:23.372Z"
+  },
+  {
+    "id": "ee78e841-afe8-4aaf-a3ea-8ce36f43de63",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-21T13:47:07.349Z"
+  },
+  {
+    "id": "e3baaefc-c137-45c8-a21f-cd295d958066",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-21T13:47:07.635Z"
+  },
+  {
+    "id": "ca3b8235-2c31-4096-a878-13c1222ca4a7",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-21T13:49:22.261Z"
+  },
+  {
+    "id": "a428dfa0-1569-4848-ac44-4d45490c22b3",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-21T13:49:22.569Z"
+  },
+  {
+    "id": "b557193e-5070-45e8-b38e-0797dc5e1df7",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:05:37.374Z"
+  },
+  {
+    "id": "9834659b-8c95-4b1a-946b-22f912fc98cc",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:05:38.248Z"
+  },
+  {
+    "id": "32eb5401-2593-4d17-b23d-f138a747fd96",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:11:42.447Z"
+  },
+  {
+    "id": "bec8374b-4f9e-48b8-8293-e29c679f775c",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:11:42.809Z"
+  },
+  {
+    "id": "f3f41009-d6af-4b3f-b0c4-48830a60695b",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:13:12.362Z"
+  },
+  {
+    "id": "4be4dfa0-4ee4-44de-b808-45e5feee8d5c",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:13:12.704Z"
+  },
+  {
+    "id": "ec1a682a-77b4-42ec-b5cb-83e53e895af8",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:14:39.812Z"
+  },
+  {
+    "id": "c86d6c20-de69-4802-89dc-086f110fb32f",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:14:40.163Z"
+  },
+  {
+    "id": "6b4914e6-d3b9-4af6-9fd4-deea8ca87248",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:34:46.185Z"
+  },
+  {
+    "id": "94420bd3-cdb7-4ba8-acf8-3aa20b2899ae",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:34:46.528Z"
+  },
+  {
+    "id": "30aa1bd0-50b5-48d9-84ab-34b8febabbeb",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:45:25.853Z"
+  },
+  {
+    "id": "29449da4-64e5-4a18-9edc-88743f578cb7",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-26T07:45:26.221Z"
+  },
+  {
+    "id": "b3c1f7cd-6a4d-44e2-8ff1-fc5f2c9f5459",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-28T05:28:42.782Z"
+  },
+  {
+    "id": "5fcce32b-21d8-4a09-81cd-1fc18c0e0a3e",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-28T05:28:43.650Z"
+  },
+  {
+    "id": "10feb010-706b-474b-a87c-94313a7cf86a",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-28T05:35:15.193Z"
+  },
+  {
+    "id": "124ac6f9-b2d2-4633-b078-f2710b51f46b",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-28T05:35:15.550Z"
+  },
+  {
+    "id": "52c9570c-917b-46d5-ab5b-30bb85520f47",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-29T02:39:19.928Z"
+  },
+  {
+    "id": "938cf742-ac48-478f-ae78-3d8e0a491d61",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-29T02:39:20.830Z"
+  },
+  {
+    "id": "3f1b95b1-25b4-4d31-93e6-63a33d053440",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-29T02:40:36.698Z"
+  },
+  {
+    "id": "382ab410-9159-4071-9c63-b801e6969e82",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-29T02:40:36.875Z"
+  },
+  {
+    "id": "d6dc7a7f-c1e9-47ea-bd03-57848cbd56df",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-29T02:46:04.805Z"
+  },
+  {
+    "id": "52cae729-87f0-4cc5-8b3d-ef140cd95df3",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-29T02:46:05.148Z"
+  },
+  {
+    "id": "8d29b54d-f492-47be-a616-e10a66119c0a",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-30T01:04:30.190Z"
+  },
+  {
+    "id": "7dc3178d-3a4f-4b2f-af9d-19bed0424dd9",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-30T01:06:09.355Z"
+  },
+  {
+    "id": "78bd66bd-5fee-413a-99d4-90c091bdb593",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-30T01:06:09.521Z"
+  },
+  {
+    "id": "052ec460-01dc-4ed1-bf75-8658455dbce3",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-30T03:49:01.401Z"
+  },
+  {
+    "id": "9474be81-2053-4270-ab3e-381e7e9544df",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-30T03:49:01.769Z"
+  },
+  {
+    "id": "cd4e4415-fe07-4093-b0d6-65badc5c9a88",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-30T03:51:22.943Z"
+  },
+  {
+    "id": "3aa8f8c5-c3a3-49e7-a685-67d6486a4af8",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-05-30T03:51:23.291Z"
+  },
+  {
+    "id": "465545c7-54c4-46da-9047-2aea36793162",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:34:23.558Z"
+  },
+  {
+    "id": "b82b84c5-9357-42e1-a2bb-efdd4a08c043",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:34:24.625Z"
+  },
+  {
+    "id": "d8b0f920-7201-4703-b62c-e4c66795104a",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:36:12.341Z"
+  },
+  {
+    "id": "335464e6-e238-4e2b-b6f1-0c9eff5ddfa0",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:45:00.699Z"
+  },
+  {
+    "id": "3741f07e-7556-4c54-872f-3460c2fa5490",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:45:01.098Z"
+  },
+  {
+    "id": "30ce14c2-46e2-465a-9559-86c057ab7de9",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:46:07.301Z"
+  },
+  {
+    "id": "38beec45-36ad-49f9-81e1-8629c604ff73",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:46:07.700Z"
+  },
+  {
+    "id": "e2ff2997-76ca-4dda-9caf-851f9ab75453",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:47:59.505Z"
+  },
+  {
+    "id": "953bff8c-e237-4392-9a7b-d2d41fe49c54",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:47:59.906Z"
+  },
+  {
+    "id": "42258dca-93d3-4fa0-af15-41b67cf4eb6f",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:50:39.838Z"
+  },
+  {
+    "id": "adb8e412-08aa-41b2-9371-aa7868f71171",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:50:40.239Z"
+  },
+  {
+    "id": "9ec446b8-44ab-42d9-8282-e2c90e3b4ed4",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:51:28.220Z"
+  },
+  {
+    "id": "90d80f9e-3c03-42a7-a99e-7497f42dc7b1",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:51:28.619Z"
+  },
+  {
+    "id": "2bc96f9a-2687-4301-b465-6f7153ba81f5",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:52:02.436Z"
+  },
+  {
+    "id": "736970e1-87a2-4aa9-9f2b-2d5f9fc9c62f",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T02:52:02.835Z"
+  },
+  {
+    "id": "45870f6c-9655-411f-8fe6-980d58ab97ee",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T03:18:05.986Z"
+  },
+  {
+    "id": "8c360c2c-1111-4111-af45-6449400114dd",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T03:18:06.385Z"
+  },
+  {
+    "id": "cceb51a2-de51-4af7-8d28-0ee681034e8c",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T03:18:33.246Z"
+  },
+  {
+    "id": "7227a5b1-0026-4d86-b215-ffbb2c82495a",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T03:18:33.646Z"
+  },
+  {
+    "id": "02c204f8-aef6-4de5-ba1c-afa6fc477c38",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T03:21:36.729Z"
+  },
+  {
+    "id": "0cf5a1fa-d815-4b9b-ab6c-d83c5e841143",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T03:24:57.954Z"
+  },
+  {
+    "id": "ae424970-af58-4178-8b71-011d1ba68718",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T03:24:58.355Z"
+  },
+  {
+    "id": "6e6658c4-9efa-4d5e-9772-266bab8b7c8b",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T03:28:13.611Z"
+  },
+  {
+    "id": "c7949625-e285-4359-a433-a527a69f4fea",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T03:28:14.013Z"
+  },
+  {
+    "id": "0e7af148-ce0f-456d-9fce-d18aeef457a9",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T05:24:42.545Z"
+  },
+  {
+    "id": "b4af569c-2102-46cc-91d7-c8f896b72557",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T05:24:42.946Z"
+  },
+  {
+    "id": "5e4c8613-c84d-441f-b4b2-d12f15b73317",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T05:29:21.796Z"
+  },
+  {
+    "id": "325ae49c-f963-4132-989a-d825935f6208",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T05:29:22.195Z"
+  },
+  {
+    "id": "d428655d-dc06-42dd-bc33-a6430b79453f",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T05:31:30.565Z"
+  },
+  {
+    "id": "a304dd22-1228-46c0-b528-5c6527b72886",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T05:31:30.964Z"
+  },
+  {
+    "id": "dd49da3a-7124-4a38-a4b9-338bfcc31bbe",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T05:36:23.142Z"
+  },
+  {
+    "id": "83cd7c2f-1c99-4d32-8add-414734611d2a",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-03T05:36:23.544Z"
+  },
+  {
+    "id": "b7ee7bdb-965e-49b4-9223-144207556755",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-04T06:41:49.401Z"
+  },
+  {
+    "id": "88f3c57e-c429-4eeb-91c2-5c27f4063278",
+    "userId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "subject": "Billing",
+    "priority": "low",
+    "message": "Halo, saya membutuhkan bantuan terkait dengan tagihan saya yang tidak sesuai.",
+    "createdAt": "2026-06-04T06:41:50.303Z"
+  }
+]

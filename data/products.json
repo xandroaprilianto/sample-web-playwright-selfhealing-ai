@@ -1,0 +1,242 @@
+[
+  {
+    "id": "prod-0007-clth-jacket",
+    "name": "Jaket Bomber Vintage",
+    "category": "Clothing",
+    "price": 599000,
+    "stock": 4,
+    "description": "Jaket bomber gaya vintage dengan bahan polyester tebal",
+    "createdAt": "2024-01-11T09:00:00.000Z"
+  },
+  {
+    "id": "prod-0008-clth-jeans",
+    "name": "Celana Jeans Slim Fit",
+    "category": "Clothing",
+    "price": 399000,
+    "stock": 55,
+    "description": "Celana jeans slim fit bahan denim stretch, nyaman dipakai seharian",
+    "createdAt": "2024-01-12T10:00:00.000Z"
+  },
+  {
+    "id": "prod-0009-clth-dress",
+    "name": "Dress Casual Floral",
+    "category": "Clothing",
+    "price": 279000,
+    "stock": 30,
+    "description": "Dress casual motif bunga, cocok untuk acara santai",
+    "createdAt": "2024-01-13T11:00:00.000Z"
+  },
+  {
+    "id": "prod-0010-food-coffee",
+    "name": "Kopi Arabika Gayo 250g",
+    "category": "Food",
+    "price": 89000,
+    "stock": 75,
+    "description": "Kopi arabika single origin dari dataran tinggi Gayo, Aceh",
+    "createdAt": "2024-01-14T08:00:00.000Z"
+  },
+  {
+    "id": "prod-0011-food-chocolate",
+    "name": "Dark Chocolate 70%",
+    "category": "Food",
+    "price": 45000,
+    "stock": 1,
+    "description": "Cokelat hitam premium 70% kakao, tanpa pemanis tambahan",
+    "createdAt": "2024-01-15T09:00:00.000Z"
+  },
+  {
+    "id": "prod-0012-food-granola",
+    "name": "Granola Oat & Honey",
+    "category": "Food",
+    "price": 65000,
+    "stock": 50,
+    "description": "Granola sehat campuran oat, madu, dan kacang-kacangan pilihan",
+    "createdAt": "2024-01-16T10:00:00.000Z"
+  },
+  {
+    "id": "prod-0013-food-tea",
+    "name": "Teh Hijau Organik",
+    "category": "Food",
+    "price": 55000,
+    "stock": 60,
+    "description": "Teh hijau organik dari perkebunan teh pilihan, kaya antioksidan",
+    "createdAt": "2024-01-17T11:00:00.000Z"
+  },
+  {
+    "id": "prod-0014-book-programming",
+    "name": "Clean Code: A Handbook",
+    "category": "Books",
+    "price": 189000,
+    "stock": 20,
+    "description": "Panduan menulis kode yang bersih dan mudah dipelihara oleh Robert C. Martin",
+    "createdAt": "2024-01-18T08:00:00.000Z"
+  },
+  {
+    "id": "prod-0015-book-design",
+    "name": "The Design of Everyday Things",
+    "category": "Books",
+    "price": 165000,
+    "stock": 3,
+    "description": "Buku klasik tentang desain yang berpusat pada pengguna oleh Don Norman",
+    "createdAt": "2024-01-19T09:00:00.000Z"
+  },
+  {
+    "id": "prod-0016-book-startup",
+    "name": "Zero to One",
+    "category": "Books",
+    "price": 145000,
+    "stock": 35,
+    "description": "Catatan tentang startup dan cara membangun masa depan oleh Peter Thiel",
+    "createdAt": "2024-01-20T10:00:00.000Z"
+  },
+  {
+    "id": "prod-0017-book-psychology",
+    "name": "Thinking, Fast and Slow",
+    "category": "Books",
+    "price": 175000,
+    "stock": 28,
+    "description": "Eksplorasi dua sistem berpikir manusia oleh Daniel Kahneman",
+    "createdAt": "2024-01-21T11:00:00.000Z"
+  },
+  {
+    "id": "prod-0018-sprt-yoga",
+    "name": "Yoga Mat Premium 6mm",
+    "category": "Sports",
+    "price": 299000,
+    "stock": 45,
+    "description": "Matras yoga anti-slip tebal 6mm, bahan TPE ramah lingkungan",
+    "createdAt": "2024-01-22T08:00:00.000Z"
+  },
+  {
+    "id": "prod-0019-sprt-dumbbell",
+    "name": "Dumbbell Set 5-20kg",
+    "category": "Sports",
+    "price": 1299000,
+    "stock": 2,
+    "description": "Set dumbbell adjustable 5 hingga 20kg, cocok untuk latihan di rumah",
+    "createdAt": "2024-01-23T09:00:00.000Z"
+  },
+  {
+    "id": "prod-0020-sprt-running",
+    "name": "Sepatu Lari Ultraboost",
+    "category": "Sports",
+    "price": 1899000,
+    "stock": 15,
+    "description": "Sepatu lari dengan teknologi boost untuk kenyamanan maksimal",
+    "createdAt": "2024-01-24T10:00:00.000Z"
+  },
+  {
+    "id": "prod-0021-sprt-bottle",
+    "name": "Botol Minum Stainless 750ml",
+    "category": "Sports",
+    "price": 189000,
+    "stock": 80,
+    "description": "Botol minum stainless steel double wall, menjaga suhu hingga 12 jam",
+    "createdAt": "2024-01-25T11:00:00.000Z"
+  },
+  {
+    "id": "prod-0022-elec-powerbank",
+    "name": "Power Bank 20000mAh",
+    "category": "Electronics",
+    "price": 449000,
+    "stock": 0,
+    "description": "Power bank kapasitas besar dengan fast charging 65W",
+    "createdAt": "2024-01-26T08:00:00.000Z"
+  },
+  {
+    "id": "775f3913-98d9-4649-800f-dccda484635c",
+    "name": "Generic Rubber Pants",
+    "category": "Food",
+    "price": 846,
+    "stock": 6,
+    "createdAt": "2026-05-20T07:15:44.437Z"
+  },
+  {
+    "id": "b9846001-a465-4f86-ac47-653df64582b5",
+    "name": "Gorgeous Steel Pants",
+    "category": "Books",
+    "price": 368,
+    "stock": 33,
+    "createdAt": "2026-05-20T07:15:44.872Z"
+  },
+  {
+    "id": "371791e3-22b9-46b4-a705-3bc34ed26a09",
+    "name": "Fantastic Gold Bacon",
+    "category": "Food",
+    "price": 598,
+    "stock": 43,
+    "createdAt": "2026-05-20T07:15:45.634Z"
+  },
+  {
+    "id": "579abba8-26e7-412a-8206-cc72a4c1238f",
+    "name": "Indomie Goreng",
+    "category": "Food",
+    "price": 3500,
+    "stock": 100,
+    "createdAt": "2026-05-20T07:16:43.437Z"
+  },
+  {
+    "id": "97c18bc9-33c6-4441-a513-3b060470eafe",
+    "name": "Luxurious Marble Sausages",
+    "category": "Clothing",
+    "price": 452,
+    "stock": 43,
+    "createdAt": "2026-05-20T07:17:33.376Z"
+  },
+  {
+    "id": "8031fea4-ab69-4c17-b41b-6068d872e628",
+    "name": "Recycled Gold Chips",
+    "category": "Sports",
+    "price": 940,
+    "stock": 99,
+    "createdAt": "2026-05-20T07:22:58.568Z"
+  },
+  {
+    "id": "efa0fefb-b03e-4886-8003-cb090a5a1088",
+    "name": "Sepatu Baru 1779261851070",
+    "category": "Sports",
+    "price": 150000,
+    "stock": 50,
+    "createdAt": "2026-05-20T07:24:11.387Z"
+  },
+  {
+    "id": "979b5713-0168-430d-a1e5-cc26fc1c6d74",
+    "name": "Sepatu Baru 1779261869464",
+    "category": "Sports",
+    "price": 150000,
+    "stock": 50,
+    "createdAt": "2026-05-20T07:24:29.789Z"
+  },
+  {
+    "id": "7300366c-1f82-4344-a10e-ea5fe471aa71",
+    "name": "Sepatu Baru 1779262172117",
+    "category": "Sports",
+    "price": 150000,
+    "stock": 50,
+    "createdAt": "2026-05-20T07:29:32.491Z"
+  },
+  {
+    "id": "a10f1068-0184-42cc-b94e-72d7894a50a6",
+    "name": "Sepatu Baru 1779262255147",
+    "category": "Sports",
+    "price": 150000,
+    "stock": 50,
+    "createdAt": "2026-05-20T07:30:55.478Z"
+  },
+  {
+    "id": "1eb71264-aa90-4de1-b61e-8ff3d46d0da5",
+    "name": "Sepatu Baru 1779266918857",
+    "category": "Sports",
+    "price": 150000,
+    "stock": 50,
+    "createdAt": "2026-05-20T08:48:39.264Z"
+  },
+  {
+    "id": "0d47bcb6-8c96-4c2a-afe2-6c24e71a8f85",
+    "name": "Sepatu Baru 1779267222990",
+    "category": "Sports",
+    "price": 150000,
+    "stock": 50,
+    "createdAt": "2026-05-20T08:53:43.314Z"
+  }
+]
